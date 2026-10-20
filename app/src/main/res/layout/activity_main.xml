@@ -9,44 +9,25 @@
         android:id="@+id/questionText"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="What is 2 + 2?"
+        android:paddingBottom="20dp"
+        android:text="Is 2+2 = 5"
         android:textSize="24sp"
-        android:textStyle="bold"
-        android:paddingBottom="20dp" />
+        android:textStyle="bold" />
 
-    <RadioGroup
-        android:id="@+id/answersGroup"
+    <Button
+        android:id="@+id/trueButton"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:text="TRUE"
+        android:layout_marginTop="20dp" />
+    <Button
+        android:id="@+id/falseButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="FALSE"
+        android:layout_marginTop="20dp" />
 
-        <RadioButton
-            android:id="@+id/answer1"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="3"
-            android:textSize="18sp" />
 
-        <RadioButton
-            android:id="@+id/answer2"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="4"
-            android:textSize="18sp" />
-
-        <RadioButton
-            android:id="@+id/answer3"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="5"
-            android:textSize="18sp" />
-
-        <RadioButton
-            android:id="@+id/answer4"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"            android:text="6"
-            android:textSize="18sp" />
-
-    </RadioGroup>
 
     <Button
         android:id="@+id/submitButton"
