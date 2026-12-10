@@ -7,10 +7,10 @@
 
     <TextView
         android:id="@+id/questionText"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_width="361dp"
+        android:layout_height="76dp"
         android:paddingBottom="20dp"
-        android:text="Does 2 + 2 = 5?"
+        android:text="Eren Jaeger is the main protagonist of Attack on Titan?"
         android:textSize="24sp"
         android:textStyle="bold" />
 
