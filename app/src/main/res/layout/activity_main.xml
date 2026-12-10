@@ -10,7 +10,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:paddingBottom="20dp"
-        android:text="Is 2+2 = 5"
+        android:text="Does 2 + 2 = 5?"
         android:textSize="24sp"
         android:textStyle="bold" />
 
